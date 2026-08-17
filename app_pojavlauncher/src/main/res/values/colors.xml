@@ -1,15 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="control_button_color">#4CC4C4C4</color>
-    <color name="control_button_pressed_color">#4D000000</color>
-
-    <color name="minebutton_color">#57CC33</color>
-    <color name="background_app">#181818</color>
-    <color name="divider">@color/background_overlay</color>
-    <color name="background_overlay">#464646</color>
-    <color name="background_status_bar">#242424</color>
-    <color name="background_bottom_bar">#232323</color>
-
+    <!-- PeakCraft Launcher Premium Color Scheme -->
+    
+    <!-- Primary Colors -->
+    <color name="peakcraft_primary">#7B2CBF</color>
+    <color name="peakcraft_primary_light">#9D4EDD</color>
+    <color name="peakcraft_accent">#00D9FF</color>
+    <color name="peakcraft_accent_light">#5DFFFF</color>
+    <color name="peakcraft_gold">#FFD60A</color>
+    
+    <!-- Control & UI Elements -->
+    <color name="control_button_color">#3B00D9FF</color>
+    <color name="control_button_pressed_color">#5D7B2CBF</color>
+    <color name="minebutton_color">#00D9FF</color>
+    
+    <!-- Backgrounds -->
+    <color name="background_app">#0D0D0D</color>
+    <color name="background_overlay">#2A1E3E</color>
+    <color name="background_status_bar">#1A0F2E</color>
+    <color name="background_bottom_bar">#150A24</color>
+    <color name="divider">#3B2A4F</color>
+    
+    <!-- Text Colors -->
     <color name="primary_text">#FFFFFF</color>
-    <color name="secondary_text">#B2B2B2</color>
+    <color name="secondary_text">#B8B8B8</color>
+    <color name="accent_text">#00D9FF</color>
+    
+    <!-- Additional highlights -->
+    <color name="success_color">#00D9FF</color>
+    <color name="warning_color">#FFD60A</color>
+    <color name="error_color">#FF006E</color>
 </resources>
