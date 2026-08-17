@@ -15,12 +15,12 @@ import androidx.annotation.StringRes;
 import androidx.collection.ArrayMap;
 import androidx.constraintlayout.widget.ConstraintLayout;
 
-import net.kdt.pojavlaunch.R;
-import net.kdt.pojavlaunch.extra.ExtraCore;
-import net.kdt.pojavlaunch.progresskeeper.ProgressKeeper;
-import net.kdt.pojavlaunch.progresskeeper.ProgressListener;
-import net.kdt.pojavlaunch.progresskeeper.TaskCountListener;
-import net.kdt.pojavlaunch.services.ProgressService;
+import com.peakcraft.launcher.R;
+import com.peakcraft.launcher.extra.ExtraCore;
+import com.peakcraft.launcher.progresskeeper.ProgressKeeper;
+import com.peakcraft.launcher.progresskeeper.ProgressListener;
+import com.peakcraft.launcher.progresskeeper.TaskCountListener;
+import com.peakcraft.launcher.services.ProgressService;
 
 import java.util.ArrayList;
 

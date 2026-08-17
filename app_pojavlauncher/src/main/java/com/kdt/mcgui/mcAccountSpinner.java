@@ -29,18 +29,18 @@ import androidx.appcompat.widget.AppCompatSpinner;
 import androidx.core.content.res.ResourcesCompat;
 
 
-import net.kdt.pojavlaunch.PojavProfile;
-import net.kdt.pojavlaunch.R;
-import net.kdt.pojavlaunch.Tools;
-import net.kdt.pojavlaunch.authenticator.listener.DoneListener;
-import net.kdt.pojavlaunch.authenticator.listener.ErrorListener;
-import net.kdt.pojavlaunch.authenticator.listener.ProgressListener;
-import net.kdt.pojavlaunch.authenticator.microsoft.PresentedException;
-import net.kdt.pojavlaunch.authenticator.microsoft.MicrosoftBackgroundLogin;
-import net.kdt.pojavlaunch.extra.ExtraConstants;
-import net.kdt.pojavlaunch.extra.ExtraCore;
-import net.kdt.pojavlaunch.extra.ExtraListener;
-import net.kdt.pojavlaunch.value.MinecraftAccount;
+import com.peakcraft.launcher.PojavProfile;
+import com.peakcraft.launcher.R;
+import com.peakcraft.launcher.Tools;
+import com.peakcraft.launcher.authenticator.listener.DoneListener;
+import com.peakcraft.launcher.authenticator.listener.ErrorListener;
+import com.peakcraft.launcher.authenticator.listener.ProgressListener;
+import com.peakcraft.launcher.authenticator.microsoft.PresentedException;
+import com.peakcraft.launcher.authenticator.microsoft.MicrosoftBackgroundLogin;
+import com.peakcraft.launcher.extra.ExtraConstants;
+import com.peakcraft.launcher.extra.ExtraCore;
+import com.peakcraft.launcher.extra.ExtraListener;
+import com.peakcraft.launcher.value.MinecraftAccount;
 
 import java.io.File;
 import java.io.IOException;
